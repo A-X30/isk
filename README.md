@@ -48,7 +48,3 @@ chmod +x isk
 ```sh
 man ./isk.1
 ```
-
-## Лицензия
-
-0BSD
