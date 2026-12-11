@@ -1736,4 +1736,3 @@ root_tmp1	rb	MAX_PATH
 root_tmp2	rb	MAX_PATH
 stat_tmp	rb	sizeof.Stat64
 out_buf		rb	MAX_PATH + 128
-
